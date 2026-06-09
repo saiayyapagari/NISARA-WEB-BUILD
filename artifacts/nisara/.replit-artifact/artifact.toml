@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Nisara — Cloud & DevOps Consulting"
+version = "1.0.0"
+id = "artifacts/nisara"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 25498
+
+[services.development]
+run = "pnpm --filter @workspace/nisara run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/nisara", "run", "build" ]
+publicDir = "artifacts/nisara/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "25498"
+BASE_PATH = "/"

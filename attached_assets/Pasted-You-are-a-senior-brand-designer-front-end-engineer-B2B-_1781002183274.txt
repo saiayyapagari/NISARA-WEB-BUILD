@@ -1,0 +1,55 @@
+You are a senior brand designer + front-end engineer + B2B copywriter. Build a complete, production-ready marketing website for a cloud consulting company. The output must look like it was designed by a top-tier human agency — NOT AI-generated. Avoid all generic AI clichés (no "Welcome to the future", no "unlock/unleash/elevate/empower/seamless/cutting-edge/revolutionize", no rocket or lightbulb emojis, no purple-blue gradient blobs, no stocky 3D blobs). Write with the calm, specific confidence of a real engineering firm.
+
+== COMPANY ==
+- Name: Nisara
+- Domain / website: www.nisaraconsulting.com
+- Email: info@nisaraconsulting.com
+- Location: Hyderabad, Telangana, India
+- Positioning: A specialist cloud & DevOps consultancy that helps companies run reliable, secure, cost-efficient infrastructure on Azure and AWS.
+
+== CORE SERVICES (make these the spine of the site) ==
+1. Azure Cloud — architecture, migration, landing zones, governance, cost optimization, security.
+2. AWS Cloud — well-architected design, migration, scaling, FinOps/cost control.
+3. DevOps — Infrastructure as Code (Terraform/Bicep), Kubernetes, monitoring/observability, automation, SRE practices.
+4. CI/CD — pipeline design and automation (GitHub Actions, Azure DevOps, GitLab CI), release automation, zero-downtime deployments.
+For each service: a clear plain-English problem it solves, what we actually deliver (concrete deliverables, not buzzwords), the tools/tech used, and the business outcome (reliability, speed, cost savings, security).
+
+== TARGET AUDIENCE ==
+CTOs, engineering managers, and founders at startups and mid-size companies who need senior cloud expertise without hiring a full in-house platform team.
+
+== SITE STRUCTURE (pages/sections) ==
+1. Header: logo "Nisara", nav (Services, Approach, Why Nisara, Industries, Contact), and a "Get in touch" button.
+2. Hero: a sharp, specific headline about reliable cloud & DevOps (not generic). One-line subhead, primary CTA "Book a free consultation", secondary CTA "See our services". Subtle, clean visual — abstract architecture lines or a tasteful infrastructure diagram, NOT a stock photo of people pointing at screens.
+3. Trust strip: tech logos we work with (Microsoft Azure, AWS, Kubernetes, Terraform, Docker, GitHub Actions, Azure DevOps, GitLab). Use simple monochrome logos.
+4. Services: 4 detailed cards/sections (Azure, AWS, DevOps, CI/CD) as described above.
+5. Our Approach: a 4-step process (Assess → Design → Implement → Operate/Optimize) with a short, concrete description of each step.
+6. Why Nisara: differentiators — senior-only engineers, certified on Azure & AWS, security-first, transparent pricing, outcome-focused. Make these believable and specific, not slogans.
+7. Industries / Use cases: e.g., SaaS scale-ups, fintech, e-commerce, healthcare — short lines on how cloud/DevOps helps each.
+8. (Optional) Stats band: tasteful, realistic metrics (e.g., "40% average cloud cost reduction", "99.9% uptime targets") — keep it honest and modest.
+9. CTA section: "Let's talk about your infrastructure" with the consultation CTA.
+10. Contact: simple form (Name, Work Email, Company, Message) + direct email info@nisaraconsulting.com + location Hyderabad, Telangana. 
+11. Footer: logo, nav links, services list, email, location, copyright "© 2026 Nisara", and a placeholder for LinkedIn.
+
+== DESIGN DIRECTION ==
+- Aesthetic: clean, technical, premium enterprise — think Vercel / Linear / Stripe / HashiCorp level polish.
+- Color: a restrained palette — deep navy or near-black base, crisp white, generous whitespace, ONE confident accent color (a deep teal or electric blue). Avoid rainbow gradients.
+- Typography: a modern, professional sans-serif (e.g., Inter, Geist, or General Sans). Strong type hierarchy, large readable headings, comfortable line spacing.
+- Layout: spacious, grid-based, lots of breathing room. Crisp dividers, subtle borders, soft shadows. Rounded-but-not-bubbly corners.
+- Motion: subtle, tasteful (fade/slide on scroll, gentle hover states). No flashy animations.
+- Imagery: abstract diagrams, line-art cloud/infra illustrations, or subtle dot/grid backgrounds. No cheesy stock photos.
+- Fully responsive (mobile-first), accessible (good contrast, semantic HTML, alt text), fast-loading.
+- Include light/dark mode if easy; default to a sophisticated dark or light theme that feels engineered.
+
+== COPYWRITING RULES (critical for not looking AI) ==
+- Specific over vague. Talk about real things: Terraform modules, blue-green deployments, landing zones, cost dashboards, on-call, RTO/RPO.
+- Short, declarative sentences. Confident, not hypey.
+- No exclamation marks. No buzzword soup. No em-dash-heavy filler.
+- Every section earns its place — cut fluff.
+
+== TECH ==
+- Build with [React + Tailwind CSS] (or the builder's native modern stack). Clean, semantic, component-based code.
+- Include basic SEO: title, meta description, Open Graph tags, favicon placeholder.
+- Title: "Nisara — Cloud & DevOps Consulting (Azure, AWS, CI/CD)".
+- Meta description: "Nisara is a Hyderabad-based cloud and DevOps consultancy specializing in Azure, AWS, DevOps, and CI/CD — building reliable, secure, cost-efficient infrastructure."
+
+Deliver the full site with placeholder-but-realistic content already written (no lorem ipsum). Make it look finished and ready to launch.
