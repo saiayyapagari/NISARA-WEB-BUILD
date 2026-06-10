@@ -84,7 +84,7 @@ export default function Nav() {
 
         <div className="hidden md:block">
           <Link href="/contact">
-            <span className="bg-blue-600 hover:bg-blue-500 text-white text-sm font-medium px-4 py-2 rounded-md transition-colors cursor-pointer inline-block">
+            <span className="bg-gradient-to-r from-blue-600 to-cyan-500 hover:from-blue-500 hover:to-cyan-400 text-white text-sm font-semibold px-4 py-2 rounded-md transition-all shadow-[0_0_20px_rgba(59,130,246,0.35)] hover:shadow-[0_0_30px_rgba(59,130,246,0.55)] cursor-pointer inline-block">
               Book a Call
             </span>
           </Link>

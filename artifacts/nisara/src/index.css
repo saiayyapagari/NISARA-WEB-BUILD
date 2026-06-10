@@ -30,14 +30,14 @@
   --foreground: 0 0% 98%;
   --card: 221 35% 10%;
   --card-foreground: 0 0% 98%;
-  --border: 221 25% 18%;
+  --border: 221 28% 20%;
   --muted: 221 25% 14%;
-  --muted-foreground: 215 16% 55%;
-  --primary: 217 91% 60%;
+  --muted-foreground: 215 20% 62%;
+  --primary: 217 100% 63%;
   --primary-foreground: 0 0% 100%;
-  --accent: 188 95% 43%;
+  --accent: 188 100% 48%;
   --accent-foreground: 0 0% 100%;
-  --ring: 217 91% 60%;
+  --ring: 217 100% 63%;
   --input: 221 25% 18%;
   
   --radius: 0.5rem;
