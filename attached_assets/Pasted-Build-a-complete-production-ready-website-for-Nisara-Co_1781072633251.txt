@@ -1,0 +1,158 @@
+Build a complete, production-ready website for Nisara Consulting — an IT consulting and cloud services company.
+
+COMPANY DETAILS:
+- Company name: Nisara
+- Full name: Nisara Consulting
+- Website: www.nisaraconsulting.com
+- Email: info@nisaraconsulting.com
+- Location: Hyderabad, Telangana, India
+- Team size: 13 (3 founders + 10 engineers)
+- Founded: 2026
+- Tagline: "Engineering cloud infrastructure that scales with your ambition"
+
+DESIGN DIRECTION:
+Style: Premium, minimal, high-contrast — inspired by Vercel, Linear, and Stripe websites. NOT generic template look. NOT AI-generated look. Think: a design studio built this, not a template.
+
+Key design principles:
+- Dark mode primary (deep navy/charcoal #0A0E1A or #0C0F1D background, NOT pure black)
+- High contrast — white text on dark backgrounds, clean and sharp
+- One accent color used sparingly — electric blue #3B82F6 or teal #06B6D4 for CTAs and highlights only
+- Generous whitespace — double the spacing you think is enough
+- Subtle grid/dot pattern in hero background (Vercel-style blueprint aesthetic)
+- Smooth scroll animations — elements fade in gently as user scrolls (use Framer Motion or AOS)
+- No stock photos of people shaking hands — use abstract geometric visuals, code snippets, or architecture diagrams
+- Typography: Inter or Geist font family, tight letter-spacing for headings, generous line-height for body text
+- Subtle glassmorphism cards (rgba background with backdrop-blur)
+- Gradient accents — subtle blue-to-teal gradients on borders or glow effects, never on large surfaces
+- Navigation: sticky top nav, transparent on scroll, with subtle blur backdrop
+
+TECH STACK: Next.js + Tailwind CSS + Framer Motion. Responsive. Dark mode default with optional light mode toggle.
+
+PAGES TO BUILD:
+
+1. HOME PAGE:
+Hero section:
+- Large headline: "Engineering Cloud Infrastructure That Scales With Your Ambition"
+- Subtext: "We help technology companies build, deploy, and scale on Azure, AWS, and modern DevOps — so your engineering team can focus on what matters."
+- Two CTAs: "Book a Discovery Call" (primary, filled blue) and "Explore Services" (secondary, outline)
+- Background: subtle animated dot grid or mesh gradient
+- Below hero: a horizontal scrolling logo bar with tech stack icons (Azure, AWS, Terraform, Kubernetes, Docker, GitHub Actions, Jenkins, Azure DevOps, Databricks, Power BI) — monochrome/gray icons that turn colored on hover
+
+Services overview section:
+- 4 cards in a bento grid layout:
+  Card 1: "Azure Cloud Services" — Cloud migration, Landing Zones, Cost Optimization, Managed Services
+  Card 2: "AWS Cloud Services" — Infrastructure design, Migration, Optimization, Managed AWS
+  Card 3: "DevOps Engineering" — CI/CD pipelines, Infrastructure as Code, Container orchestration, Monitoring
+  Card 4: "CI/CD & Automation" — Pipeline design, GitHub Actions, Azure DevOps, Automated testing, Release management
+- Each card has a subtle icon, hover glow effect, and an arrow link to the service page
+
+Why Nisara section:
+- 3-column layout with metrics/stats:
+  "13+ Engineers" — Certified cloud and DevOps professionals
+  "Azure & AWS" — Multi-cloud expertise across both platforms
+  "24/7 Support" — Dedicated team for managed services clients
+- Below metrics: a short paragraph about the company's approach — engineering-first, no fluff, outcome-driven consulting
+
+CTA banner:
+- "Let's Talk About Your Infrastructure" with a "Schedule a Call" button
+- Subtle gradient border animation
+
+2. ABOUT US PAGE:
+- Company story: 2-3 paragraphs about why Nisara was founded, the vision, and the approach
+- Founders section: 3 cards with placeholder for photo, name, title, LinkedIn link, and 2-line bio
+- Values section: 3 values in cards — "Engineering Excellence," "Client Partnership," "Transparent Communication"
+- Team stats: engineers, certifications, projects delivered
+
+3. SERVICES PAGES (4 separate pages or sections):
+
+AZURE CLOUD SERVICES page:
+- Hero with headline: "Azure Cloud Expertise — From Migration to Managed Services"
+- Services grid:
+  * Cloud Readiness Assessment
+  * Azure Migration (Lift & Shift, Re-architecture)
+  * Azure Landing Zone Setup
+  * Cost Optimization & FinOps
+  * Azure Managed Services (24/7)
+  * Security & Compliance (Defender, Sentinel)
+- Each service: icon, title, 2-line description, "Learn more" link
+- Tech stack bar: Azure logos (App Service, AKS, Functions, SQL, Cosmos DB, Storage, DevOps, Monitor)
+- CTA: "Discuss Your Azure Strategy"
+
+AWS CLOUD SERVICES page:
+- Hero: "AWS Cloud Solutions — Built for Scale and Reliability"
+- Services grid:
+  * AWS Infrastructure Design & Setup
+  * AWS Migration Services
+  * Cost Optimization & Billing Analysis
+  * AWS Managed Services
+  * Serverless Architecture (Lambda, API Gateway)
+  * Security & IAM Configuration
+- Tech stack bar: AWS logos (EC2, S3, Lambda, RDS, EKS, CloudFormation, CodePipeline, CloudWatch)
+- CTA: "Discuss Your AWS Strategy"
+
+DEVOPS ENGINEERING page:
+- Hero: "DevOps That Actually Ships — Faster, Safer, Every Time"
+- Services grid:
+  * DevOps Assessment & Roadmap
+  * Infrastructure as Code (Terraform, Bicep, CloudFormation)
+  * Container Orchestration (Docker, Kubernetes, EKS, AKS)
+  * Monitoring & Observability (Prometheus, Grafana, CloudWatch, Azure Monitor)
+  * DevSecOps Implementation
+  * Managed DevOps (Monthly retainer)
+- Tech stack bar: Terraform, Docker, Kubernetes, Helm, Prometheus, Grafana, SonarQube, Trivy
+- CTA: "Audit My DevOps Pipeline"
+
+CI/CD & AUTOMATION page:
+- Hero: "Automated Pipelines — From Code Commit to Production in Minutes"
+- Services grid:
+  * CI/CD Pipeline Design & Setup
+  * GitHub Actions Workflows
+  * Azure DevOps Pipelines
+  * AWS CodePipeline & CodeBuild
+  * Automated Testing Integration
+  * Release Management & GitOps
+- Tech stack bar: GitHub Actions, Azure DevOps, Jenkins, ArgoCD, FluxCD, GitLab CI
+- CTA: "Automate My Deployments"
+
+4. CASE STUDIES / WORK PAGE:
+- Grid of 3 case study cards (POC projects for now):
+  * "Automated CI/CD Pipeline for Fintech App on Azure" — GitHub Actions + AKS + Terraform
+  * "Data Lake Architecture on Azure Synapse + Databricks" — End-to-end data platform
+  * "Multi-cloud Infrastructure with Terraform" — Azure + AWS landing zones
+- Each card: challenge, solution, tools used, outcome
+- "Results" section with mock metrics (40% faster deployments, 35% cost reduction)
+- These can be marked as "Proof of Concept" subtly
+
+5. CONTACT US PAGE:
+- Split layout: form on left, details on right
+- Form fields: Name, Email, Company, Service Interest (dropdown: Azure/AWS/DevOps/CI-CD/Other), Message
+- Right side: email (info@nisaraconsulting.com), location (Hyderabad, Telangana), and embedded Calendly or Cal.com booking widget
+- "Or book a call directly" with calendar link button
+
+GLOBAL ELEMENTS:
+
+Navigation:
+- Logo (Nisara wordmark) on left
+- Links: Home, About, Services (dropdown with 4 services), Case Studies, Contact
+- CTA button: "Book a Call" (accent color)
+
+Footer:
+- 4 columns: Company (About, Careers, Blog), Services (Azure, AWS, DevOps, CI/CD), Resources (Case Studies, Blog, Contact), Connect (LinkedIn, GitHub, Twitter, Email)
+- Bottom row: © 2026 Nisara Consulting. All rights reserved. | Privacy Policy | Terms
+- Location: Hyderabad, Telangana, India
+
+SEO:
+- Proper meta titles and descriptions for every page
+- Schema markup for organization and services
+- Alt text on all images
+- Semantic HTML (header, main, section, article, footer)
+
+CRITICAL RULES:
+1. DO NOT use any stock photos of people, handshakes, or offices
+2. DO NOT use rounded, bubbly, "friendly startup" aesthetics — this should feel engineered and precise
+3. DO NOT use placeholder text like "Lorem ipsum" — write real, specific copy for everything
+4. DO use subtle animations — fade-in on scroll, hover glow on cards, smooth page transitions
+5. DO ensure perfect mobile responsiveness — test at 375px and 768px breakpoints
+6. DO make the site feel like it was designed by a studio, not generated by AI
+7. The overall feel should be: Vercel's precision + Stripe's polish + Linear's dark elegance
+8. Use code font (monospace) for technical terms like `terraform apply` or `kubectl` in service descriptions to add authenticity

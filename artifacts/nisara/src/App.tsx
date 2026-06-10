@@ -2,17 +2,39 @@ import { Switch, Route, Router as WouterRouter } from "wouter";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
+import Nav from "@/components/Nav";
+import Footer from "@/components/Footer";
 import NotFound from "@/pages/not-found";
 import Home from "@/pages/Home";
+import About from "@/pages/About";
+import CaseStudies from "@/pages/CaseStudies";
+import Contact from "@/pages/Contact";
+import Azure from "@/pages/services/Azure";
+import AWS from "@/pages/services/AWS";
+import DevOps from "@/pages/services/DevOps";
+import CICD from "@/pages/services/CICD";
 
 const queryClient = new QueryClient();
 
 function Router() {
   return (
-    <Switch>
-      <Route path="/" component={Home} />
-      <Route component={NotFound} />
-    </Switch>
+    <div className="min-h-screen bg-background text-foreground flex flex-col">
+      <Nav />
+      <main className="flex-1">
+        <Switch>
+          <Route path="/" component={Home} />
+          <Route path="/about" component={About} />
+          <Route path="/case-studies" component={CaseStudies} />
+          <Route path="/contact" component={Contact} />
+          <Route path="/services/azure" component={Azure} />
+          <Route path="/services/aws" component={AWS} />
+          <Route path="/services/devops" component={DevOps} />
+          <Route path="/services/cicd" component={CICD} />
+          <Route component={NotFound} />
+        </Switch>
+      </main>
+      <Footer />
+    </div>
   );
 }
 
